@@ -1,0 +1,25 @@
+LLMOPS
+
+- llmops is the engineering discipline of building, depolying, monitoring,
+evaluating, and continously improving applications that are powered by LLMs.
+
+MLOPS - focuses on managing machine learning models and lifecycle
+LLMOPS - extends the lifecycle to application involving LLMs, prompts, RAGs,
+agents, embeddings and model APIs
+
+Expectations:
+- Build production-ready LLM Application using APIs, open-source models and RAG
+- Versions and manage prompts, datasets, models, and application configurations
+- Evaluate LLM outputs for correctness, relevance, hallucination and safety
+- Deploy LLM applications using Docker, AWS and Kubernetes
+- Monitor latency, token usage, cost, errors, and user feedbacks
+- Implement security controls, guardrails, and data privacy protections
+- Automate the evaluation, depolyment, and model or prompt updates through CI/CD
+
+
+LLMOPs lifecycle and architecture
+1. Build - Data, Prompts, Models, Rags, agents
+2. Test and Evaluate - Datasets, Quality metrics, Safety, Regression tests
+3. Deploy - CI/CD, Docker, Cloud, Kubernetes, API gateway 
+4. Monitor - Traces, Quality check, Latency, Cost
+5. CI - Continuous improvement - Fix Failures, Improve prompts, re-evaluate
