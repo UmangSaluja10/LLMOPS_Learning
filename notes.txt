@@ -23,3 +23,19 @@ LLMOPs lifecycle and architecture
 3. Deploy - CI/CD, Docker, Cloud, Kubernetes, API gateway 
 4. Monitor - Traces, Quality check, Latency, Cost
 5. CI - Continuous improvement - Fix Failures, Improve prompts, re-evaluate
+
+
+Projects for resume:
+Beginner - Production ready LLM API: Build a fastAPI application that uses
+an LLM to summarise, classify request, and generate structured responses
+(skills: Pydantic, FastAPI, retries, rate limiting, token usage logging, Docker and unit tests)
+Intermediate - Interprise RAG knowledge assistant: Create a chatbot 
+that answers questions from a company document with citation, and source references
+(skills: Ingestion Pipeline, Chunking, Embedding, VectorDB, Retrieval eval)
+Intermediate - LLM Evaluation and Observability Platform: Build an eval Pipeline
+that compares prompt and model versions, track failures, and produce Quality
+and cost reports
+(skills: LangFuse, MLFlow, Ragas, evaluation datsets, traces, token accounting)
+Advanced - Agentic Customer Support Copilot: Build an agent that searches knowledge 
+base, checks order information, prepares a response and escalate complex case for human approval
+(skills: LangGraph, Tool Calling, State Management, retries, Memory, Human-in-the-loop, Agent tracing and tool failure recovery)
