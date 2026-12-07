@@ -1,41 +1,95 @@
-LLMOPS
+LLMOps
 
-- llmops is the engineering discipline of building, depolying, monitoring,
-evaluating, and continously improving applications that are powered by LLMs.
+- llmops is the engineering discipline of building, deploying, monitoring, evaluating, and continuously improving applications that are powered by LLMs
 
-MLOPS - focuses on managing machine learning models and lifecycle
-LLMOPS - extends the lifecycle to application involving LLMs, prompts, RAGs,
-agents, embeddings and model APIs
+MLOps - focuses on managing machine learning models and lifecycle
+LLMOps - extends the lifecycle to applications involving LLMs, prompts, RAGs, agents, embeddings and model APIs
+
 
 Expectations:
-- Build production-ready LLM Application using APIs, open-source models and RAG
-- Versions and manage prompts, datasets, models, and application configurations
+- Build production-ready LLM appplication using APIs, open-source models and RAG
+- Versions and manage prompts, datasets, models and application configurations
 - Evaluate LLM outputs for correctness, relevance, hallucination and safety
 - Deploy LLM applications using Docker, AWS and Kubernetes
-- Monitor latency, token usage, cost, errors, and user feedbacks
+- Monitor latency, token usage, costs, errors, and user feedbacks
 - Implement security controls, guardrails, and data privacy protections
-- Automate the evaluation, depolyment, and model or prompt updates through CI/CD
+- Automate the evalution, deployment, and model or prompt updates through CI/CD
 
 
-LLMOPs lifecycle and architecture
-1. Build - Data, Prompts, Models, Rags, agents
-2. Test and Evaluate - Datasets, Quality metrics, Safety, Regression tests
-3. Deploy - CI/CD, Docker, Cloud, Kubernetes, API gateway 
-4. Monitor - Traces, Quality check, Latency, Cost
-5. CI - Continuous improvement - Fix Failures, Improve prompts, re-evaluate
+LLMOps lifecycle and architecture
+1. Build
+- Data, Prompts, Models, RAGs, Agents
+2. Test and evaluate
+- Datasets, Quality metrics, Safety, Regression tests
+3. Deploy
+- CI/CD, Docker, cLOUD, Kubernetes, API gateway
+4. Monitor
+- Traces, Quality check, Latency, Cost
+5. CI - Continuous improvement
+- Fix failures, Improve prompts, re-evaluate
 
 
-Projects for resume:
-Beginner - Production ready LLM API: Build a fastAPI application that uses
-an LLM to summarise, classify request, and generate structured responses
-(skills: Pydantic, FastAPI, retries, rate limiting, token usage logging, Docker and unit tests)
-Intermediate - Interprise RAG knowledge assistant: Create a chatbot 
-that answers questions from a company document with citation, and source references
-(skills: Ingestion Pipeline, Chunking, Embedding, VectorDB, Retrieval eval)
-Intermediate - LLM Evaluation and Observability Platform: Build an eval Pipeline
-that compares prompt and model versions, track failures, and produce Quality
-and cost reports
-(skills: LangFuse, MLFlow, Ragas, evaluation datsets, traces, token accounting)
-Advanced - Agentic Customer Support Copilot: Build an agent that searches knowledge 
-base, checks order information, prepares a response and escalate complex case for human approval
-(skills: LangGraph, Tool Calling, State Management, retries, Memory, Human-in-the-loop, Agent tracing and tool failure recovery)
+Projects
+Beginner:
+Production-ready LLM API
+- Build a FastAPI application that uses an LLM to summarise, classify requests, and generate structured responses
+Skills: Pydantic, FastAPI, retires, rate limiting, token usage logging, Docker and unit tests
+
+Intermediate:
+Enterprise RAG Knowledge Assistant
+- Create a chatbot that answers questions from a company document with citation, and source references
+Skills: Ingestion Pipeline, Chunking, Embedding, VectorDB, Retrieval eval
+
+LLM Evaluation and Observability Platform
+- Build an eval pipeline that compares prompt and model versions, track failures, and produce quality and cost reports.
+Skills: LangFuse, MlFlow, Ragas, evaluation datasets, traces, token accounting
+
+
+Advanced:
+Agentic Customer Support Copilot
+- Build an agent that searches Knowledge base, checks order information, prepares a response and escalate complex cases for human approval
+Skills: LangGraph, Tool Calling, State management, Retries, Memory, Human-in-the-loop, Agent tracing and tool failure recovery
+
+
+=======================================
+
+AI Support Copilot
+- Lightweight support assistant for a fictional e-comm company
+
+Tech stack:
+UI - Streamlit
+LLM - Gemini
+RAG - LangChain
+Vector DB - FAISS
+Evaluation - Ragas + Pytest
+Observability - LangFuse
+Containerisation - Docker
+Version Control - GitHub
+
+
+
+1. Basic setup
+2. Gemini API Integration
+3. Streamlit UI
+4. RAG with LangChain
+5. Vector DB with FAISS
+6. Evaluation with Ragas and Pytest
+
+RAG - Retrieval Augmented Generation
+1. Create a small knowledge base with product and return policy documents
+2. Load the documents and split them into chunks
+3. Generate embeddings and create FAISS vector index
+4. Retrieve relevant documents for each customer question
+5. Pass the retrieved documents to the LLM for generating a response
+
+FAISS - Facebook AI Similarity Search
+- Developed by Meta for fast similarity search and clustering of dense vectors
+- Works in-memory and on-disk, supports CPU and GPU, and can handle large Datasets
+How it works?
+- Vector including: FAISS organizes high-dimensional vectors into an index structured
+that allows for efficient similarity Search
+- Similarity metrics: It finds the nearest neighbours to a query vector using Euclidean distance, cosine similarity, or other
+distance metrics.
+- Compression and quantization: FAISS can compress vectors to reduce memory usage and speed up search, using techniques like prosuct quantiaztion.
+
+Context
