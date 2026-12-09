@@ -60,5 +60,5 @@ def get_context(vector_store, question, top_k=3):
         source = os.path.basename(doc.metadata.get("source", "Unknown"))
         context_parts.append(f"Source: {source}\nContent: {doc.page_content}")
         sources.append(source)
-        context = "\n\n".join(context_parts)
-        return context, sources
+    context = "\n\n".join(context_parts)
+    return context, sources
