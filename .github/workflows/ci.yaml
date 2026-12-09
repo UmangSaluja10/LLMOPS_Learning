@@ -1,4 +1,3 @@
-.github/workflows/ci.yml
 name: AI Support Copilot CI
 
 on:
